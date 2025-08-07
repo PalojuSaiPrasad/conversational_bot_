@@ -1,0 +1,282 @@
+[
+    {
+        "id": "1",
+        "name": "MacBook Air M2",
+        "description": "13.6-inch Liquid Retina display, Apple M2 chip, 8GB RAM, 256GB SSD",
+        "price": 1199.0,
+        "best_for": "Students, professionals who need a lightweight and powerful laptop for everyday tasks"
+    },
+    {
+        "id": "2",
+        "name": "Dell XPS 15",
+        "description": "15.6-inch 4K OLED display, Intel Core i7, 16GB RAM, 512GB SSD, NVIDIA GeForce RTX 3050 Ti",
+        "price": 1999.99,
+        "best_for": "Content creators, professionals who need high performance for demanding tasks"
+    },
+    {
+        "id": "3",
+        "name": "iPhone 14 Pro",
+        "description": "6.1-inch Super Retina XDR display, A16 Bionic chip, 128GB storage, Triple-camera system",
+        "price": 999.0,
+        "best_for": "Apple enthusiasts, photographers, and those who want the latest smartphone technology"
+    },
+    {
+        "id": "4",
+        "name": "Samsung Galaxy S23 Ultra",
+        "description": "6.8-inch Dynamic AMOLED 2X display, Snapdragon 8 Gen 2, 256GB storage, 200MP main camera",
+        "price": 1199.99,
+        "best_for": "Android power users, mobile photographers, and those who want a large screen"
+    },
+    {
+        "id": "5",
+        "name": "Sony WH-1000XM5",
+        "description": "Wireless noise-cancelling headphones, 30-hour battery life, Touch controls",
+        "price": 399.99,
+        "best_for": "Audiophiles, frequent travelers, and those who value top-notch noise cancellation"
+    },
+    {
+        "id": "6",
+        "name": "iPad Air (5th generation)",
+        "description": "10.9-inch Liquid Retina display, Apple M1 chip, 64GB storage, 12MP wide camera",
+        "price": 599.0,
+        "best_for": "Digital artists, students, and casual users who want a powerful and versatile tablet"
+    },
+    {
+        "id": "7",
+        "name": "LG C2 OLED TV",
+        "description": "55-inch 4K OLED display, 120Hz refresh rate, HDMI 2.1, webOS smart platform",
+        "price": 1499.99,
+        "best_for": "Home theater enthusiasts, gamers, and those who want top-tier picture quality"
+    },
+    {
+        "id": "8",
+        "name": "Sony PlayStation 5",
+        "description": "AMD Zen 2 CPU, 16GB GDDR6 RAM, 825GB SSD, 4K gaming at up to 120 FPS",
+        "price": 499.99,
+        "best_for": "Gamers who want the latest console technology and exclusive PlayStation titles"
+    },
+    {
+        "id": "9",
+        "name": "Bose QuietComfort Earbuds II",
+        "description": "Wireless noise-cancelling earbuds, CustomTune sound calibration, 6 hours battery life",
+        "price": 299.0,
+        "best_for": "Music lovers who prefer earbuds and want excellent noise cancellation"
+    },
+    {
+        "id": "10",
+        "name": "ASUS ROG Zephyrus G14",
+        "description": "14-inch QHD 120Hz display, AMD Ryzen 9, 16GB RAM, 1TB SSD, NVIDIA GeForce RTX 3060",
+        "price": 1649.99,
+        "best_for": "Gamers and professionals who need a powerful yet portable laptop"
+    },
+    {
+        "id": "11",
+        "name": "Microsoft Surface Pro 9",
+        "description": "13-inch PixelSense display, Intel Core i5, 8GB RAM, 256GB SSD, Windows 11",
+        "price": 1099.99,
+        "best_for": "Professionals who need a versatile 2-in-1 device for work and light creative tasks"
+    },
+    {
+        "id": "12",
+        "name": "Canon EOS R6 Mark II",
+        "description": "24.2MP full-frame CMOS sensor, 4K60p video, 40 fps continuous shooting",
+        "price": 2499.0,
+        "best_for": "Professional photographers and videographers who need a versatile mirrorless camera"
+    },
+    {
+        "id": "13",
+        "name": "Nintendo Switch OLED Model",
+        "description": "7-inch OLED screen, 64GB storage, enhanced audio, wired LAN port in dock",
+        "price": 349.99,
+        "best_for": "Gamers who want a hybrid console for both handheld and TV play with improved display"
+    },
+    {
+        "id": "14",
+        "name": "Apple Watch Series 8",
+        "description": "Always-On Retina display, Blood Oxygen app, ECG app, Water resistant 50 meters",
+        "price": 399.0,
+        "best_for": "Fitness enthusiasts, health-conscious individuals, and Apple ecosystem users"
+    },
+    {
+        "id": "15",
+        "name": "Sonos Arc",
+        "description": "Dolby Atmos soundbar, 11 high-performance drivers, Voice control with Alexa or Google Assistant",
+        "price": 899.0,
+        "best_for": "Home theater enthusiasts who want premium audio without multiple speakers"
+    },
+    {
+        "id": "16",
+        "name": "DJI Mavic 3",
+        "description": "4/3 CMOS Hasselblad Camera, 5.1K video, 46 minutes max flight time, OcuSync 3+ transmission",
+        "price": 2049.0,
+        "best_for": "Professional aerial photographers and videographers"
+    },
+    {
+        "id": "17",
+        "name": "Logitech MX Master 3S",
+        "description": "8,000 DPI optical sensor, Quiet clicks, USB-C quick charging, Bluetooth and USB receiver",
+        "price": 99.99,
+        "best_for": "Professionals and power users who need a high-performance and ergonomic mouse"
+    },
+    {
+        "id": "18",
+        "name": "Razer Blade 15",
+        "description": "15.6-inch QHD 240Hz display, Intel Core i7, 16GB RAM, 1TB SSD, NVIDIA GeForce RTX 3070 Ti",
+        "price": 2499.99,
+        "best_for": "Hardcore gamers and content creators who need desktop-level performance in a laptop"
+    },
+    {
+        "id": "19",
+        "name": "GoPro HERO11 Black",
+        "description": "5.3K60 video, 27MP photos, HyperSmooth 5.0 stabilization, Waterproof to 33ft",
+        "price": 499.99,
+        "best_for": "Action sports enthusiasts and vloggers who need a rugged and versatile camera"
+    },
+    {
+        "id": "20",
+        "name": "Garmin Fenix 7",
+        "description": "Multi-band GPS, Real-time stamina, Up to 37 days battery life in smartwatch mode",
+        "price": 699.99,
+        "best_for": "Serious athletes and outdoor enthusiasts who need advanced tracking and long battery life"
+    },
+    {
+        "id": "21",
+        "name": "Acer Aspire 5",
+        "description": "15.6-inch Full HD IPS Display, AMD Ryzen 5 5500U, 8GB RAM, 256GB NVMe SSD",
+        "price": 549.99,
+        "best_for": "Budget-conscious users, students, and casual users needing a reliable laptop"
+    },
+    {
+        "id": "22",
+        "name": "TCL 55",
+        "description": "55-inch 4K UHD display, HDR, Roku smart platform, Voice control",
+        "price": 319.99,
+        "best_for": "Those wanting a large 4K TV with smart features at an affordable price"
+    },
+    {
+        "id": "23",
+        "name": "Xiaomi Redmi Note 11",
+        "description": "6.43-inch AMOLED display, Snapdragon 680, 4GB RAM, 128GB storage, 50MP quad camera",
+        "price": 199.99,
+        "best_for": "Budget-conscious smartphone users who still want good features"
+    },
+    {
+        "id": "24",
+        "name": "JBL Flip 6",
+        "description": "Portable Bluetooth speaker, Waterproof, 12 hours playtime, PartyBoost for pairing multiple speakers",
+        "price": 129.95,
+        "best_for": "Music lovers who want a durable, portable speaker for outdoor use"
+    },
+    {
+        "id": "25",
+        "name": "Anker PowerCore 26800 Portable Charger",
+        "description": "26800mAh capacity, 3 USB ports, Charges most phones over 6 times, 6 days of power",
+        "price": 69.99,
+        "best_for": "Travelers, outdoor enthusiasts, and anyone needing long-lasting portable power"
+    },
+    {
+        "id": "26",
+        "name": "Roku Streaming Stick 4K",
+        "description": "4K/HDR/Dolby Vision, Long-range Wi-Fi, Voice remote, Access to multiple streaming services",
+        "price": 49.99,
+        "best_for": "Cord-cutters wanting to add smart features to their TV at an affordable price"
+    },
+    {
+        "id": "27",
+        "name": "Fitbit Charge 5",
+        "description": "Color touchscreen, 24/7 heart rate, Built-in GPS, 7-day battery life, Stress management tools",
+        "price": 149.95,
+        "best_for": "Health-conscious individuals wanting comprehensive fitness tracking"
+    },
+    {
+        "id": "28",
+        "name": "Amazon Echo Dot (5th Gen)",
+        "description": "Improved audio, Alexa voice assistant, Smart home hub, Temperature sensor",
+        "price": 49.99,
+        "best_for": "Smart home enthusiasts, those wanting an affordable entry into voice-controlled assistants"
+    },
+    {
+        "id": "29",
+        "name": "Logitech C920x HD Pro Webcam",
+        "description": "1080p/30fps video calling, Dual mics, Automatic light correction, 78\u00b0 field of view",
+        "price": 69.99,
+        "best_for": "Remote workers, online teachers, and anyone needing quality video for calls"
+    },
+    {
+        "id": "30",
+        "name": "Kindle Paperwhite",
+        "description": "'6.8' display, 300 ppi, Adjustable warm light, Waterproof, 10 weeks of battery life",
+        "price": 139.99,
+        "best_for": "Avid readers who want a dedicated e-reader with a paper-like display"
+    },
+    {
+        "id": "31",
+        "name": "Tile Mate (2022) Bluetooth Tracker",
+        "description": "Up to 250ft range, Water resistant, 3-year battery life, Works with iOS and Android",
+        "price": 24.99,
+        "best_for": "People who frequently misplace their belongings and want an easy way to find them"
+    },
+    {
+        "id": "32",
+        "name": "Arlo Essential Spotlight Camera",
+        "description": "1080p HD video, Color night vision, 2-Way Audio, 6-month battery life, Wire-free",
+        "price": 129.99,
+        "best_for": "Homeowners wanting to enhance their security with an easy-to-install outdoor camera"
+    },
+    {
+        "id": "33",
+        "name": "Instant Pot Duo 7-in-1 Electric Pressure Cooker",
+        "description": "6 Quart, 7 functions, 13 customizable programs, Dishwasher-safe parts",
+        "price": 99.95,
+        "best_for": "Busy individuals or families who want to save time on cooking"
+    },
+    {
+        "id": "34",
+        "name": "SteelSeries Arctis 1 Wireless Gaming Headset",
+        "description": "Lossless 2.4GHz wireless, Detachable mic, 20+ hour battery life, Compatible with PC, PS4, Switch",
+        "price": 99.99,
+        "best_for": "Gamers wanting a versatile wireless headset for multiple platforms"
+    },
+    {
+        "id": "35",
+        "name": "Fujifilm Instax Mini 11 Instant Camera",
+        "description": "Auto-exposure, Selfie mode, Built-in flash, Uses Instax Mini film",
+        "price": 69.99,
+        "best_for": "Photography enthusiasts who enjoy the novelty of instant prints"
+    },
+    {
+        "id": "36",
+        "name": "Anker Soundcore Liberty Air 2 Pro",
+        "description": "Active Noise Cancelling, Wireless charging, 26-hour battery life, IPX4 water resistance",
+        "price": 129.99,
+        "best_for": "Music lovers wanting quality true wireless earbuds with ANC at a mid-range price"
+    },
+    {
+        "id": "37",
+        "name": "Philips Hue White and Color Ambiance Starter Kit",
+        "description": "4 color smart bulbs, Hue Bridge, 16 million colors, Works with Alexa, Google Assistant, and Apple HomeKit",
+        "price": 199.99,
+        "best_for": "Smart home enthusiasts who want to add customizable lighting to their setup"
+    },
+    {
+        "id": "38",
+        "name": "Oculus Quest 2",
+        "description": "All-in-one VR headset, 256GB storage, 1832x1920 per eye resolution, 3D positional audio",
+        "price": 399.99,
+        "best_for": "VR enthusiasts and gamers who want a high-quality, standalone VR experience"
+    },
+    {
+        "id": "39",
+        "name": "DJI Mini 2 Drone",
+        "description": "4K camera, 3-axis gimbal, 31-minute flight time, 10km video transmission, 249g ultralight",
+        "price": 449.0,
+        "best_for": "Beginners and hobbyists wanting a compact, high-quality drone for aerial photography"
+    },
+    {
+        "id": "40",
+        "name": "Ember Temperature Control Smart Mug 2",
+        "description": "10 oz capacity, 1.5-hour battery life, App-controlled, Maintains temperature between 120\u00b0F\u2013145\u00b0F",
+        "price": 129.95,
+        "best_for": "Coffee and tea enthusiasts who want their drink to stay at the perfect temperature"
+    }
+]
